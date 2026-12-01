@@ -7,9 +7,7 @@ Aplikasi mobile Flutter untuk mencari, menyimpan, dan memasak resep khas Nusanta
 - **Aplikasi (Flutter):** https://github.com/anggchr1/MasakYuk
 - **Backend Web (Laravel):** https://github.com/anggapraseetio/MasakYuk
 - **Unduhan APK:** lihat [Releases](https://github.com/anggchr1/MasakYuk/releases) (unduh file `.apk` lalu pasang di Android)
-- **Versi Web:** tersedia sebagai backend API Laravel; lihat repo web di atas untuk dokumentasi dan deployment
-
-> Catatan: versi web belum memiliki URL publik tetap di sini. Cek repo web atau Releases Flutter untuk tautan web terbaru.
+- **Versi Web:** https://app.masakyuk.jagoankode.my.id/
 
 ---
 
